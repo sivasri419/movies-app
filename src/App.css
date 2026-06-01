@@ -1,0 +1,18 @@
+body { font-family: Arial, sans-serif; padding: 20px; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+.card {
+  border: 1px solid #ccc;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.card:hover { background: #f0f0f0; }
+.detail { max-width: 600px; margin: auto; }
+button { margin-bottom: 20px; padding: 8px 16px; cursor: pointer; }
+@media (max-width: 600px) {
+  .grid { grid-template-columns: 1fr; }
+}
